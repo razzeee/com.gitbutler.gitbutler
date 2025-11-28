@@ -230,4 +230,9 @@
   <provides>
     <binary>git-butler</binary>
   </provides>
+  <keywords>
+    <keyword>gitbutler</keyword>
+    <keyword>git client</keyword>
+    <keyword>source control</keyword>
+  </keywords>
 </component>
